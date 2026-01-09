@@ -53,7 +53,7 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>(
 
     // Shadow styles
     const shadowStyles: React.CSSProperties = elevated ? {
-      boxShadow: shadows.xs,
+      boxShadow: shadows.sm,
     } : {};
 
     const cardStyles: React.CSSProperties = {
